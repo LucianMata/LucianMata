@@ -26,6 +26,5 @@ Sou apaixonado por decodificar ecossistemas complexos. Com uma base sólida em g
 * 🥩 Adepto de uma rotina alimentar focada em alta performance (low-carb/alta proteína).
 
 ### 📫 Como me encontrar:
-* 📧 [Seu e-mail]
-* 🔗 [LinkedIn](link)
-* 🎓 [ResearchGate / Google Scholar](link)
+* 🔗 [LinkedIn](https://www.linkedin.com/in/luciano-mata-895b7148)
+* 💻 [GitHub](https://github.com/LucianMata)
